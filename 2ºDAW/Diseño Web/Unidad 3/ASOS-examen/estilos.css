@@ -1,0 +1,298 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+div#content header#head-asos {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-color: #2d2d2d;
+    color: white;
+    padding: 0.5rem;
+}
+
+div#content header#head-asos nav#icons {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+div#content header#head-asos div.input-group,
+div#content header#head-asos nav#main-menu input#menu-icon,
+div#content footer#asos-foot nav#desktop-menu,
+div#content footer#asos-foot nav#additional-menu ul li#extra {
+    display: none;
+}
+
+div#content header#head-asos nav#main-menu input#menu-icon:checked+ul#menu {
+    display: flex;
+    position: absolute;
+    left: 0;
+    top: 4rem;
+    padding-left: 1rem;
+    font-weight: bold;
+}
+
+div#content header#head-asos nav#main-menu ul#menu li {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid white;
+    font-size: 2rem;
+}
+
+div#content header#head-asos nav#main-menu ul#menu li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+div#content header#head-asos nav#main-menu input#menu-icon:checked+label span.line-menu {
+    background-color: #ff1744;
+}
+
+div#content header#head-asos>nav#main-menu>label {
+    width: 4rem;
+    height: 3.5rem;
+    display: block;
+    cursor: pointer;
+    position: relative;
+    margin: 0;
+}
+
+div#content header#head-asos>nav#main-menu>label>span.line-menu {
+    position: absolute;
+    top: 1.9rem;
+    left: 1rem;
+    width: 1.9rem;
+    height: .2rem;
+    background: white;
+}
+
+div#content header#head-asos>nav#main-menu>label>span.line-menu:nth-child(1) {
+    top: 1.25rem;
+}
+
+div#content header#head-asos>nav#main-menu>label>span.line-menu:nth-child(3) {
+    top: 2.5rem;
+}
+
+div#content header#head-asos>nav#main-menu>ul#menu {
+    display: flex;
+    flex-flow: column;
+    gap: 2rem;
+    position: absolute;
+    left: -60vw;
+    top: 45px;
+    background-color: #2d2d2d;
+    z-index: 100;
+    width: 60vw;
+    height: 100vh;
+    padding: 2rem;
+}
+
+div#content header#head-asos nav#main-menu input#menu-icon:checked~ul#menu {
+    left: 0;
+}
+
+div#content section.products {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 2rem 0;
+    padding: 1.5rem;
+    margin: auto;
+}
+
+div#content section.products h2 {
+    flex-basis: 100%;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 1rem 0 2rem;
+}
+
+div#content section.products article.item {
+    display: flex;
+    flex-flow: column;
+    position: relative;
+    gap: 1rem;
+    flex-basis: 48%;
+}
+
+div#content section.products article.item img {
+    order: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+div#content section.products article.item h3 {
+    order: 2;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+div#content section.products article.item p.price {
+    order: 3;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #777777;
+    margin: 0;
+}
+
+div#content section.products article.item i {
+    position: absolute;
+    order: 4;
+    font-size: 1.8rem;
+    top: 1rem;
+    right: 1rem;
+    background-color: white;
+    color: black;
+    padding: 1rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+div#content section.products article.item i.fa-heart:hover {
+    font-weight: 900;
+    color: #999999;
+}
+
+div#content footer#asos-foot {
+    display: flex;
+    flex-flow: row;
+    background-color: #dddddd;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.6rem;
+    gap: 1rem;
+    font-size: 1.4rem;
+}
+
+div#content footer#asos-foot nav#additional-menu {
+    margin-left: auto;
+}
+
+div#content footer#asos-foot nav#additional-menu ul {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+div#content footer#asos-foot nav#additional-menu ul li {
+    padding: 0 1rem;
+}
+
+div#content footer#asos-foot nav#additional-menu ul li:first-child {
+    border-right: 1px solid black;
+}
+
+@media screen and (min-width: 1024px) {
+    div#content header#head-asos {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.5rem;
+    }
+
+    div#content header#head-asos div#logo {
+        order: 1;
+    }
+
+    div#content header#head-asos div#logo svg {
+        width: 10.4rem;
+        height: auto;
+    }
+
+    div#content header#head-asos nav#main-menu {
+        order: 2;
+        flex-basis: 50%;
+        margin-left: auto;
+    }
+
+    div#content header#head-asos>nav#main-menu>label {
+        display: none;
+    }
+
+    div#content header#head-asos>nav#main-menu>ul#menu {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-around;
+        align-items: center;
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        border: none;
+        transition: none;
+    }
+
+    div#content header#head-asos nav#main-menu ul#menu li {
+        font-size: 1.6rem;
+        padding: 0;
+        border: none;
+    }
+
+    div#content header#head-asos nav#main-menu ul#menu li a {
+        display: block;
+        border-bottom: 1px solid white;
+        padding-bottom: 0.3rem;
+    }
+
+    div#content header#head-asos nav#icons {
+        order: 3;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-basis: 22%;
+        font-size: 2.2rem;
+        padding: 0;
+        margin-left: 2rem;
+        gap: 1rem;
+    }
+
+    div#content section.products h2 {
+        display: none;
+    }
+
+    div#content section.products article.item {
+        display: flex;
+        flex-flow: column;
+        flex-basis: 23.875%;
+        flex-grow: 0;
+        flex-shrink: 0;
+        height: auto;
+        position: relative;
+        gap: 1rem;
+    }
+
+    div#content section.products article.item i {
+        top: 0.5rem;
+        right: 0.5rem;
+    }
+}
